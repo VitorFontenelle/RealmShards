@@ -1,0 +1,6 @@
+---
+description: RealmShards visual standard for all image and animation work
+alwaysApply: true
+---
+
+Before briefing, generating, drawing, editing, importing, or reviewing any RealmShards image or animation, read the complete root `ART_DIRECTION.md`. Apply it to sprites, visual effects, environments, UI, and screen backgrounds, including art created with external tools or generated in code. Work on one asset family per pass. Review assets at actual gameplay scale and use the checklist in the standard before moving on.

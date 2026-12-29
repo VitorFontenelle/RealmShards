@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## RealmShards visual work
+
+Before briefing, generating, drawing, editing, importing, or reviewing any project image or animation, open and follow the root [visual standard](ART_DIRECTION.md). It applies to sprites, visual effects, environments, UI, and screen backgrounds, including assets made with external tools or generated in code. Use the shared perspective, lighting and pixel density in the guide, then check the result at gameplay scale. Work on one asset family per pass and use the review checklist before moving on.
+
 ## Cursor Cloud specific instructions
 
 RealmShards is a **Unity 6 (`6000.5.6f1`) URP 2D local co-op roguelite** (see `README.md`,
